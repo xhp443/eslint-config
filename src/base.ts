@@ -94,6 +94,14 @@ export const baseConfig = defineConfig([
       '@typescript-eslint/no-unsafe-function-type': 'off',
       '@typescript-eslint/no-unused-expressions': 'off',
       '@typescript-eslint/return-await': 'error',
+      '@typescript-eslint/consistent-type-imports': [
+        'error',
+        {
+          disallowTypeAnnotations: false,
+          fixStyle: 'separate-type-imports',
+          prefer: 'type-imports'
+        }
+      ],
       '@typescript-eslint/no-unused-vars': [
         'error',
         {
