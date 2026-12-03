@@ -1,6 +1,6 @@
 {
   "name": "@xhp443/eslint-config",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "eslint config",
   "type": "module",
   "license": "MIT",
